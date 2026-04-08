@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Tapsirma</title>
+   </head>
+   <body>
+      <h2>neshe nan alasiz?</h2>
+      <form>
+         <input type="number" min="1" max="10">
+      </form>
+      <br>
+      <button type="submit">Jiberiw</button>
+      
+   </body>
+</html>
